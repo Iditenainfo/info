@@ -1,16 +1,18 @@
 ---
-description: YouTube, Telegram и Meduza — через user-playwright (Browsec smart); остальное без VPN
+description: YouTube, Telegram, Meduza, Instagram, Facebook, X и TikTok — через user-playwright (Browsec smart); остальное без VPN
 alwaysApply: true
 ---
 
 # Браузер агента
 
-Один Playwright MCP: `user-playwright` — Chromium с Browsec. Глобальный VPN выключен. Smart-правила: `youtube.com`, `youtu.be`, `t.me`, `telegram.org`, `meduza.io` (и их CDN). Не брендовый Chrome: с Chrome 137+ `--load-extension` не работает.
+Один Playwright MCP: `user-playwright` — Chromium с Browsec. Глобальный VPN выключен (`userPac.mode: direct`). Smart-фильтры Browsec (proxy, страна `lt`): `youtube.com`, `youtu.be`, `googlevideo.com`, `ytimg.com`, `t.me`, `telegram.org`, `meduza.io`, `instagram.com`, `cdninstagram.com`, `facebook.com`, `fb.com`, `fbcdn.net`, `x.com`, `twitter.com`, `twimg.com`, `t.co`, `tiktok.com`, `tiktokcdn.com`, `tiktokv.com`. Не брендовый Chrome: с Chrome 137+ `--load-extension` не работает.
 
 Brave и `user-playwright-brave` не использовать. Запасного браузера нет.
 
-Все сайты открывать через `user-playwright`. Сниппет и WebFetch для `youtube.com`, `youtu.be`, `t.me`, `telegram.org`, `meduza.io` проверкой не считать.
+Все сайты открывать через `user-playwright`. Сниппет и WebFetch для `youtube.com`, `youtu.be`, `t.me`, `telegram.org`, `meduza.io`, `instagram.com`, `facebook.com`, `fb.com`, `x.com`, `twitter.com`, `tiktok.com` проверкой не считать.
 
 Если страница в `user-playwright` не грузится — остановиться и написать это. Не подменять другим браузером.
+
+Проверенную вкладку закрыть (`browser_tabs` close). Не копить вкладки: лишние, которые сейчас не нужны, закрыть.
 
 После смены конфига MCP `playwright` — Restart в Cursor Settings → MCP.
