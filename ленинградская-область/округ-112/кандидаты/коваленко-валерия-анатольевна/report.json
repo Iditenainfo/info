@@ -1,0 +1,59 @@
+{
+  "кандидат": "Коваленко Валерия Анатольевна",
+  "страница_сайта": "https://iditena.org/districts/112/",
+  "срез": "2026-08-27",
+  "на_сайте": true,
+  "перенесено": [
+    {
+      "раздел": "идентичность",
+      "поле": "ФИО",
+      "значение_сайт": "Коваленко Валерия Анатольевна",
+      "url_сайт": "https://iditena.org/districts/112/",
+      "url_источник": "https://vyborg.tv/politika/izbirkom-lenoblasti-zaregistriroval-sem-kandidatov-v-deputaty-gosudarstvennoj-dumy/",
+      "достоверно": true,
+      "проблема": "PDF постановления ИК ЛО на сайте комиссии не опубликован; сверка по сообщению о заседании 30.07.2026"
+    },
+    {
+      "раздел": "идентичность",
+      "поле": "Партия / самовыдвижение",
+      "значение_сайт": "Справедливая Россия",
+      "url_сайт": "https://iditena.org/districts/112/",
+      "url_источник": "https://vyborg.tv/politika/izbirkom-lenoblasti-zaregistriroval-sem-kandidatov-v-deputaty-gosudarstvennoj-dumy/",
+      "достоверно": true,
+      "проблема": ""
+    },
+    {
+      "раздел": "идентичность",
+      "поле": "Округ",
+      "значение_сайт": "округ № 112, Всеволожский, Ленинградская область",
+      "url_сайт": "https://iditena.org/districts/112/",
+      "url_источник": "https://vyborg.tv/politika/izbirkom-lenoblasti-zaregistriroval-sem-kandidatov-v-deputaty-gosudarstvennoj-dumy/",
+      "достоверно": true,
+      "проблема": ""
+    },
+    {
+      "раздел": "идентичность",
+      "поле": "Статус на странице округа",
+      "значение_сайт": "в списке кандидатов; индекс поддержки войны: ожидает оценки; в «Подробнее» все оси — ожидает оценки; на карточке списка — «Описание готовится и будет опубликовано позже»",
+      "url_сайт": "https://iditena.org/districts/112/",
+      "url_источник": "https://vyborg.tv/politika/izbirkom-lenoblasti-zaregistriroval-sem-kandidatov-v-deputaty-gosudarstvennoj-dumy/",
+      "достоверно": true,
+      "проблема": ""
+    },
+    {
+      "раздел": "идентичность",
+      "поле": "Наличие на сайте",
+      "значение_сайт": "есть; срез данных 25 августа 2026; 6 кандидатов; статус карточки: только состав кандидатов",
+      "url_сайт": "https://iditena.org/districts/112/",
+      "url_источник": "https://iditena.org/districts/112/",
+      "достоверно": true,
+      "проблема": ""
+    }
+  ],
+  "итог": {
+    "перенесено": 5,
+    "достоверно": 5,
+    "не_подтвердилось": 0,
+    "источник_недоступен": 0
+  }
+}
